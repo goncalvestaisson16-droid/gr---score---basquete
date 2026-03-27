@@ -1,0 +1,315 @@
+// DADOS COMPLETOS DE JOGADORES (NBA + NBB) - PRONTO PARA O SITE GR SCORE
+const dadosJogadoresBasquete = {
+    // Configuração para alternar entre ligas
+    ligas: ["NBA", "NBB"],
+
+    // Jogadores da NBA
+    nba: [
+        {
+            id: 1,
+            nome: "LeBron James",
+            apelido: "King James",
+            time: "Los Angeles Lakers",
+            posicao: "Ala/Pivô",
+            idade: 39,
+            altura: "2.06m",
+            peso: "113kg",
+            foto: "https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png",
+            
+            medias: {
+                pontos: 25.8,
+                rebotes: 7.9,
+                assistencias: 7.4,
+                roubos: 1.3,
+                bloqueios: 0.5,
+                acerto: "85% 17/20"
+            },
+            
+            ult20j: {
+                pts: [28,25,32,21,29,35,24,27,30,22,26,29,31,25,23,28,26,30,27,24],
+                reb: [7,8,10,6,9,7,8,6,9,7,8,11,6,8,9,7,8,6,9,7],
+                ast: [6,7,8,5,9,6,7,8,7,6,8,9,7,6,8,7,9,8,7,6]
+            },
+            
+            score: 88.7,
+            linhaPadrao: 22.5
+        },
+        {
+            id: 2,
+            nome: "Stephen Curry",
+            apelido: "Chef Curry",
+            time: "Golden State Warriors",
+            posicao: "Armador",
+            idade: 36,
+            altura: "1.88m",
+            peso: "86kg",
+            foto: "https://cdn.nba.com/headshots/nba/latest/1040x760/201939.png",
+            
+            medias: {
+                pontos: 29.1,
+                rebotes: 4.7,
+                assistencias: 6.3,
+                roubos: 1.1,
+                bloqueios: 0.2,
+                acerto: "90% 18/20"
+            },
+            
+            ult20j: {
+                pts: [32,28,35,25,31,38,29,33,27,30,34,28,32,36,29,31,33,27,30,32],
+                reb: [4,5,3,6,4,5,3,4,5,3,4,6,5,4,3,5,4,6,3,5],
+                ast: [5,6,7,4,6,5,7,6,5,7,6,5,8,6,7,5,6,7,5,6]
+            },
+            
+            score: 91.3,
+            linhaPadrao: 25.0
+        },
+        {
+            id: 3,
+            nome: "Peyton Watson",
+            apelido: "PW",
+            time: "Denver Nuggets",
+            posicao: "Ala",
+            idade: 22,
+            altura: "2.03m",
+            peso: "95kg",
+            foto: "https://cdn.nba.com/headshots/nba/latest/1040x760/204060.png",
+            
+            medias: {
+                pontos: 12.8,
+                rebotes: 4.2,
+                assistencias: 2.1,
+                roubos: 0.8,
+                bloqueios: 0.6,
+                acerto: "100% 20/20"
+            },
+            
+            ult20j: {
+                pts: [21,24,23,26,25,19,30,31,21,11,18,35,13,21,29,17,10,14,15,20],
+                reb: [5,4,6,3,7,5,8,6,4,2,3,7,4,5,6,3,2,3,4,5],
+                ast: [2,3,1,4,2,3,5,4,2,1,2,5,3,2,4,1,0,2,1,3]
+            },
+            
+            score: 93.2,
+            linhaPadrao: 9.5
+        }
+    ],
+
+    // Jogadores do NBB (Brasil)
+    nbb: [
+        {
+            id: 101,
+            nome: "Marquinhos Vieira",
+            apelido: "Marquinhos",
+            time: "Franca Basquete",
+            posicao: "Pivô",
+            idade: 36,
+            altura: "2.07m",
+            peso: "115kg",
+            foto: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Marquinhos_Vieira_%28cropped%29.jpg/330px-Marquinhos_Vieira_%28cropped%29.jpg",
+            
+            medias: {
+                pontos: 16.2,
+                rebotes: 8.9,
+                assistencias: 2.3,
+                roubos: 1.2,
+                bloqueios: 1.5,
+                acerto: "82% 16/19"
+            },
+            
+            ult20j: {
+                pts: [14,18,15,22,13,19,17,20,15,12,18,21,16,14,23,17,15,19,16,18],
+                reb: [7,9,10,6,8,11,9,7,8,6,10,12,9,8,11,7,9,10,8,9],
+                ast: [2,3,1,4,2,3,2,1,3,2,4,3,2,1,3,2,4,1,2,3]
+            },
+            
+            score: 87.5,
+            linhaPadrao: 15.0
+        },
+        {
+            id: 102,
+            nome: "Didi Louzada",
+            apelido: "Didi",
+            time: "São Paulo FC Basquete",
+            posicao: "Ala/Armador",
+            idade: 25,
+            altura: "1.98m",
+            peso: "92kg",
+            foto: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Didi_Louzada_%28cropped%29.jpg/330px-Didi_Louzada_%28cropped%29.jpg",
+            
+            medias: {
+                pontos: 18.5,
+                rebotes: 4.6,
+                assistencias: 3.8,
+                roubos: 1.4,
+                bloqueios: 0.3,
+                acerto: "88% 17/19"
+            },
+            
+            ult20j: {
+                pts: [16,21,19,23,15,20,17,22,18,14,20,25,19,16,22,18,17,21,19,20],
+                reb: [4,5,3,6,4,5,3,4,5,3,4,6,5,4,3,5,4,6,3,5],
+                ast: [3,5,4,6,2,4,5,3,4,2,5,6,4,3,5,4,3,5,4,6]
+            },
+            
+            score: 89.2,
+            linhaPadrao: 17.5
+        },
+        {
+            id: 103,
+            nome: "Bruno Caboclo",
+            apelido: "Caboclo",
+            time: "Minas Tênis Clube",
+            posicao: "Ala/Pivô",
+            idade: 28,
+            altura: "2.06m",
+            peso: "102kg",
+            foto: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Bruno_Caboclo_%28cropped%29.jpg/330px-Bruno_Caboclo_%28cropped%29.jpg",
+            
+            medias: {
+                pontos: 15.7,
+                rebotes: 7.8,
+                assistencias: 1.9,
+                roubos: 0.9,
+                bloqueios: 1.8,
+                acerto: "79% 15/19"
+            },
+            
+            ult20j: {
+                pts: [13,17,15,20,12,18,16,19,14,11,17,20,15,13,22,16,14,18,15,17],
+                reb: [6,8,9,5,7,10,8,6,7,5,9,11,8,7,10,6,8,9,7,8],
+                ast: [1,3,2,3,1,2,1,2,3,1,2,3,1,2,3,2,1,2,1,3]
+            },
+            
+            score: 85.8,
+            linhaPadrao: 14.0
+        }
+    ],
+
+    // FUNÇÕES PARA INTEGRAÇÃO COM O SITE
+    carregarJogador: function(liga, nomeJogador) {
+        const lista = this[liga.toLowerCase()];
+        return lista.find(jogador => jogador.nome.toLowerCase() === nomeJogador.toLowerCase()) || lista[0];
+    },
+
+    listarJogadoresPorLiga: function(liga) {
+        return this[liga.toLowerCase()].map(jogador => ({
+            nome: jogador.nome,
+            time: jogador.time,
+            foto: jogador.foto,
+            id: jogador.id
+        }));
+    },
+
+    atualizarGraficoSite: function(jogador, tipo) {
+        return jogador.ult20j[tipo.toLowerCase()] || jogador.ult20j.pts;
+    }
+};
+
+
+// CÓDIGO DE INTEGRAÇÃO DIRETA COM O SITE GR SCORE
+// (Coloque isso no script do seu HTML)
+document.addEventListener('DOMContentLoaded', function() {
+    // Elementos do site
+    const nomeJogadorEl = document.getElementById('nomeJogador');
+    const timeJogadorEl = document.getElementById('timeJogador');
+    const fotoJogadorEl = document.getElementById('fotoJogador').querySelector('img');
+    const ult20jEl = document.getElementById('ult20j');
+    const acertoEl = document.getElementById('acerto');
+    const linhaEl = document.getElementById('linha');
+    const scoreDiaEl = document.getElementById('scoreDia');
+    const valorLinhaAtualEl = document.getElementById('valorLinhaAtual');
+    const graficoContainerEl = document.getElementById('grafico');
+    const seletorLigaEl = document.getElementById('seletorLiga');
+
+    // Carregar liga inicial
+    let ligaAtual = "NBA";
+    let jogadorAtual = dadosJogadoresBasquete.carregarJogador(ligaAtual, "Peyton Watson");
+
+    // Função para atualizar o site com dados do jogador
+    function atualizarSite() {
+        nomeJogadorEl.textContent = jogadorAtual.nome;
+        timeJogadorEl.textContent = jogadorAtual.time;
+        fotoJogadorEl.src = jogadorAtual.foto;
+        ult20jEl.textContent = jogadorAtual.medias.pontos.toFixed(1);
+        acertoEl.textContent = jogadorAtual.medias.acerto;
+        linhaEl.textContent = jogadorAtual.linhaPadrao.toFixed(1);
+        scoreDiaEl.textContent = `${jogadorAtual.score} 🔥`;
+        valorLinhaAtualEl.textContent = jogadorAtual.linhaPadrao.toFixed(1);
+        
+        // Atualizar gráfico com pontos por padrão
+        atualizarGrafico(dadosJogadoresBasquete.atualizarGraficoSite(jogadorAtual, "pts"));
+    }
+
+    // Função para desenhar o gráfico
+    function atualizarGrafico(valores) {
+        graficoContainerEl.innerHTML = `<div class="eixo-x">
+            <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+            <span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+        </div>`;
+        
+        valores.forEach((valor, index) => {
+            const barra = document.createElement('div');
+            barra.classList.add('barra-grafico');
+            barra.style.height = `${valor * 7}px`;
+            barra.style.left = `${index * (100 / valores.length) + 2}px`;
+            graficoContainerEl.appendChild(barra);
+        });
+    }
+
+    // Adicionar seletor de liga no site (se não existir)
+    if (!seletorLigaEl) {
+        const headerTop = document.querySelector('.header-top');
+        const seletor = document.createElement('select');
+        seletor.id = 'seletorLiga';
+        seletor.style.marginRight = '10px';
+        seletor.style.padding = '5px';
+        seletor.style.backgroundColor = '#333';
+        seletor.style.color = '#00FF00';
+        seletor.style.border = '2px solid #00FF00';
+        seletor.style.borderRadius = '5px';
+        
+        dadosJogadoresBasquete.ligas.forEach(liga => {
+            const option = document.createElement('option');
+            option.value = liga;
+            option.textContent = liga;
+            seletor.appendChild(option);
+        });
+
+        headerTop.insertBefore(seletor, headerTop.querySelector('.btn-seguir'));
+
+        // Evento para trocar de liga
+        seletor.addEventListener('change', function() {
+            ligaAtual = this.value;
+            jogadorAtual = dadosJogadoresBasquete.carregarJogador(ligaAtual, "");
+            atualizarSite();
+        });
+    }
+
+    // Atualizar filtros de estatísticas
+    document.querySelectorAll('.filtro-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const tipo = this.dataset.tipo || "pts";
+            atualizarGrafico(dadosJogadoresBasquete.atualizarGraficoSite(jogadorAtual, tipo));
+        });
+    });
+
+    // Atualizar ajuste de linha
+    document.getElementById('btnMenos').addEventListener('click', function() {
+        let valor = parseFloat(valorLinhaAtualEl.textContent);
+        valor -= 0.5;
+        valorLinhaAtualEl.textContent = valor.toFixed(1);
+    });
+
+    document.getElementById('btnMais').addEventListener('click', function() {
+        let valor = parseFloat(valorLinhaAtualEl.textContent);
+        valor += 0.5;
+        valorLinhaAtualEl.textContent = valor.toFixed(1);
+    });
+
+    document.getElementById('btnReset').addEventListener('click', function() {
+        valorLinhaAtualEl.textContent = jogadorAtual.linhaPadrao.toFixed(1);
+    });
+
+    // Carregar dados iniciais
+    atualizarSite();
+});
